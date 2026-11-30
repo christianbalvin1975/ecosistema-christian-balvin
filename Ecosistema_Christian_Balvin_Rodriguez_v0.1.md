@@ -12,7 +12,7 @@ version: 0.1
 **Documento maestro de referencia**
 
 -   **Versión:** 0.1
--   **Estado:** listo para lanzamiento inicial para revisión eventual
+-   **Estado:** Borrador inicial para revisión del titular
 -   **Fecha:** 30 de noviembre de 2026
 -   **Titular y responsable de actualización:** Christian Balvin
     Rodríguez
