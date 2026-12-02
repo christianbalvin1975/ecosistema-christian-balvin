@@ -464,31 +464,14 @@ sostenibilidad comercial requieren desarrollo progresivo.
 Las relaciones siguientes describen oportunidades estratégicas, no
 acuerdos comerciales ya formalizados.
 
-  -----------------------------------------------------------------------
-  Relación                            Complementariedad posible
-  ----------------------------------- -----------------------------------
-  Christian → Parada Gráfica          Experiencia profesional, contactos,
-                                      representación y captación
-                                      comercial.
-
-  Christian → Libros de Amazonas      Relaciones literarias, búsqueda de
-                                      títulos y actividad comercial.
-
-  Christian → Ediciones Umbral        Dirección, criterio editorial,
-                                      diseño y desarrollo del proyecto.
-
-  Parada Gráfica → Ediciones Umbral   Capacidades de diagramación,
-                                      diseño, preparación de archivos y
-                                      coordinación de producción.
-
-  Libros de Amazonas → Ediciones      Posible canal de comercialización
-  Umbral                              de títulos publicados por la
-                                      editorial.
-
-  Ediciones Umbral → Libros de        Posible incorporación de
-  Amazonas                            publicaciones propias al catálogo
-                                      de la librería.
-  -----------------------------------------------------------------------
+| Relación | Complementariedad posible |
+| --- | --- |
+| Christian → Parada Gráfica | Experiencia profesional, contactos, representación y captación comercial. |
+| Christian → Libros de Amazonas | Relaciones literarias, búsqueda de títulos y actividad comercial. |
+| Christian → Ediciones Umbral | Dirección, criterio editorial, diseño y desarrollo del proyecto. |
+| Parada Gráfica → Ediciones Umbral | Capacidades de diagramación, diseño, preparación de archivos y coordinación de producción. |
+| Libros de Amazonas → Ediciones Umbral | Posible canal de comercialización de títulos publicados por la editorial. |
+| Ediciones Umbral → Libros de Amazonas | Posible incorporación de publicaciones propias al catálogo de la librería. |
 
 ### 6.1. Límites que deben respetarse
 
@@ -558,24 +541,12 @@ La frecuencia de publicación del perfil personal queda **pendiente**.
 Toda propuesta de comunicación debe respetar la identidad y el propósito
 de la cuenta en la que se publicará.
 
-  -----------------------------------------------------------------------
-  Identidad                           Centro de comunicación
-  ----------------------------------- -----------------------------------
-  Christian Balvin Rodríguez          Literatura, cultura, arte e
-                                      historia; presencia personal y
-                                      ampliación de la red cultural.
-
-  Parada Gráfica                      Necesidades de clientes y
-                                      soluciones gráficas, con evolución
-                                      hacia el diseño editorial.
-
-  Libros de Amazonas                  Libros disponibles, selección,
-                                      comentarios sobre libros y
-                                      comercialización.
-
-  Ediciones Umbral                    Obras, autores, pensamiento,
-                                      criterios y actividad editorial.
-  -----------------------------------------------------------------------
+| Identidad | Centro de comunicación |
+| --- | --- |
+| Christian Balvin Rodríguez | Literatura, cultura, arte e historia; presencia personal y ampliación de la red cultural. |
+| Parada Gráfica | Necesidades de clientes y soluciones gráficas, con evolución hacia el diseño editorial. |
+| Libros de Amazonas | Libros disponibles, selección, comentarios sobre libros y comercialización. |
+| Ediciones Umbral | Obras, autores, pensamiento, criterios y actividad editorial. |
 
 ### 8.1. Criterios transversales
 
@@ -704,31 +675,10 @@ Cada modificación sustancial debe incluir:
 
 ### 10.4. Registro de cambios
 
-  ----------------------------------------------------------------------
-  Versión                 Fecha                   Descripción
-  ----------------------- ----------------------- ----------------------
-  0.1                     2026-11-30              Primera estructura del
-                                                  documento maestro.
-
-  0.2                     2026-11-30              Parada Gráfica:
-                                                  oferta real y giro
-                                                  gradual hacia el
-                                                  diseño editorial.
-                                                  Perfil personal:
-                                                  reglas de contenido y
-                                                  objetivo de red.
-                                                  Libros de Amazonas:
-                                                  expectativa,
-                                                  inventario y venta.
-                                                  Ediciones Umbral:
-                                                  meta de largo plazo y
-                                                  primeros títulos. Se
-                                                  retiraron datos
-                                                  personales de
-                                                  terceros. Pendiente de
-                                                  revisión y aprobación
-                                                  de Christian.
-  ----------------------------------------------------------------------
+| Versión | Fecha | Descripción |
+| --- | --- | --- |
+| 0.1 | 2026-11-30 | Primera estructura del documento maestro. |
+| 0.2 | 2026-11-30 | Parada Gráfica: oferta real y giro gradual hacia el diseño editorial. Perfil personal: reglas de contenido y objetivo de red. Libros de Amazonas: expectativa, inventario y venta. Ediciones Umbral: meta de largo plazo y primeros títulos. Se retiraron datos personales de terceros. Pendiente de revisión y aprobación de Christian. |
 
 ### 10.5. Información que no debe publicarse
 
