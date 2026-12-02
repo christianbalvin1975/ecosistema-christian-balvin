@@ -1,18 +1,18 @@
 ---
 language: es
 last_updated: 2026-11-30
-status: Borrador inicial para revisión del titular
+status: Borrador para revisión del titular
 subtitle: Documento maestro de identidad, proyectos y articulación
 title: Ecosistema Christian Balvin Rodríguez
-version: 0.1
+version: 0.2
 ---
 
 # ECOSISTEMA CHRISTIAN BALVIN RODRÍGUEZ
 
 **Documento maestro de referencia**
 
--   **Versión:** 0.1
--   **Estado:** Borrador inicial para revisión del titular
+-   **Versión:** 0.2
+-   **Estado:** Borrador para revisión del titular
 -   **Fecha:** 30 de noviembre de 2026
 -   **Titular y responsable de actualización:** Christian Balvin
     Rodríguez
@@ -65,11 +65,11 @@ El ecosistema está articulado alrededor de la identidad personal de
 actividades, públicos y objetivos diferenciados:
 
 1.  **Parada Gráfica:** servicios de diseño, impresión y producción
-    gráfica integral.
+    gráfica integral, con evolución prevista hacia el diseño editorial.
 2.  **Libros de Amazonas:** actividad de librería y comercialización de
-    libros.
-3.  **Ediciones Umbral:** proyecto editorial independiente dedicado a la
-    selección, recuperación y edición de obras.
+    libros usados a clientes finales.
+3.  **Ediciones Umbral:** sello editorial propio de filosofía y
+    literatura, meta de largo plazo.
 
 Las cuatro identidades tienen presencia o proyección en Facebook: el
 perfil personal y las tres Fanpages.
@@ -103,6 +103,19 @@ identidades.
 No se debe convertir una Fanpage en un canal de publicidad permanente de
 las otras.
 
+### 1.3. Horizonte a largo plazo
+
+**Establecido.** La meta de más largo plazo es contar con un sello
+editorial propio, con varios títulos en stock y otros en archivo, y
+poder vivir de esa actividad.
+
+Parada Gráfica sostiene los ingresos de la etapa inicial. Libros de
+Amazonas aporta experiencia en el comercio de libros y puede generar
+ventas más rápido. Ediciones Umbral concentra la meta final.
+
+La ruta se irá ajustando en el camino. Lo importante es empezar y
+avanzar de forma ordenada y estructurada.
+
 ------------------------------------------------------------------------
 
 ## 2. Identidad central: Christian Balvin Rodríguez
@@ -118,13 +131,58 @@ intelectual, cultural y relacional.
 
 -   Presentar a Christian Balvin Rodríguez como persona y profesional.
 -   Comunicar intereses, trayectoria, actividades y reflexiones.
--   Construir y mantener relaciones personales y profesionales.
--   Conectar, cuando resulte natural, con las actividades de los tres
-    proyectos.
+-   Construir y ampliar una red de contactos del mundo cultural.
 -   Desarrollar una presencia personal coherente, reconocible y
     auténtica.
 
-### 2.2. Criterios de comunicación
+### 2.2. Objetivo de la red de contactos
+
+**Establecido.** Desde el perfil personal se busca ampliar la red de
+contactos del mundo cultural: literatos, poetas, historiadores,
+sociólogos y artistas, y también cualquier persona a la que le guste la
+literatura o la lectura, porque la finalidad de fondo es el comercio del
+libro.
+
+Esos contactos pueden convertirse en clientes o en recomendadores. No se
+busca una conversión rápida: el perfil construye reputación y presencia.
+
+### 2.3. Contenido que se publica
+
+**Establecido.**
+
+-   **Temas:** literatura, cultura, arte e historia.
+-   **Actualidad:** pueden comentarse temas de actualidad, incluidos
+    política y religión, **sin hacer proselitismo**.
+-   **Enfoque:** todo reel, fotografía o publicación debe contribuir al
+    desarrollo del nombre y la presencia de Christian, a cómo lo
+    perciben sus contactos y a ampliar la red.
+
+**No se publica:**
+
+-   Temas sentimentales ni información familiar.
+-   Saludos de cumpleaños familiares.
+-   Viajes.
+-   Fotografías de amigos. A un amigo se le puede saludar con un texto,
+    nunca con fotos.
+
+**Frecuencia sostenible:** pendiente de definir.
+
+### 2.4. Mención de los proyectos desde el perfil
+
+**Pendiente.** Se evaluará en su momento. Criterios ya establecidos:
+
+-   No se debe hacer publicidad ni propaganda de las Fanpages en el
+    perfil personal.
+-   El tono de las publicaciones debe ser discreto, acorde con el tipo
+    de personas con las que se busca conectar.
+
+**Propuesta (no aprobada):** que el perfil muestre los proyectos de
+forma pasiva en su sección de información, y que solo comparta de vez en
+cuando contenido cultural de las Fanpages, nunca ofertas ni precios. Si
+una publicación suena a venta, va en la Fanpage; si suena a cultura,
+puede ir en el perfil.
+
+### 2.5. Criterios de comunicación
 
 La presentación personal debe transmitir personalidad y cercanía. Se
 busca evitar un tono excesivamente institucional, frío, genérico o
@@ -134,7 +192,7 @@ La biografía y las publicaciones deben tener ritmo, claridad y capacidad
 de conexión. No se debe sacrificar autenticidad por aparentar una imagen
 corporativa.
 
-### 2.3. Estado general
+### 2.6. Estado general
 
 **En desarrollo.** Se ha trabajado la presentación y la biografía del
 perfil. La construcción de una presencia personal más activa y
@@ -150,13 +208,27 @@ consistente continúa pendiente.
 **Lema:** Soluciones Gráficas Efectivas\
 **Conceptos de apoyo:** diseño · impresión · producción
 
-Parada Gráfica es la unidad orientada a ofrecer y coordinar soluciones
-de diseño, impresión y producción gráfica integral.
+Parada Gráfica es la unidad donde se ofrecen los servicios de Christian.
+En la etapa inicial su prioridad es generar actividad comercial e
+ingresos en el corto plazo.
 
-Su prioridad es generar actividad comercial e ingresos en el corto
-plazo.
+### 3.2. Dirección estratégica
 
-### 3.2. Posicionamiento
+**Establecido.** La finalidad de Parada Gráfica es el **diseño
+editorial**, relacionado con la producción y el comercio de libros.
+
+La etapa actual es de transición: se acepta el trabajo que llegue,
+aunque sean encargos pequeños y de montos bajos, mientras se avanza
+gradualmente hacia una selección de clientes y proyectos de diseño
+editorial.
+
+-   El diseño editorial es la **línea hacia la que evoluciona** la
+    página, no una línea secundaria.
+-   Los primeros clientes no serán necesariamente de diseño editorial.
+-   **Pendiente:** no se ha fijado fecha ni condición para el giro. Por
+    ahora es una intención de avance gradual.
+
+### 3.3. Posicionamiento
 
 Parada Gráfica ofrece soluciones integrales y coordina las distintas
 etapas de los trabajos con proveedores y especialistas cuando
@@ -167,7 +239,7 @@ impresión con maquinaria propia.** La propuesta consiste en gestionar y
 resolver el trabajo gráfico de principio a fin, según las necesidades
 del cliente.
 
-### 3.3. Capacidades y experiencia relevantes
+### 3.4. Capacidades y experiencia relevantes
 
 La experiencia de Christian incluye, entre otras áreas:
 
@@ -181,11 +253,31 @@ La experiencia de Christian incluye, entre otras áreas:
 Estas capacidades pueden sustentar la oferta de servicios, sin implicar
 que todos los trabajos deban ejecutarse internamente.
 
-### 3.4. Orientación comercial
+### 3.5. Oferta de servicios
+
+**Sí se acepta:**
+
+-   Diseño de piezas gráficas, como calendarios y folletos.
+-   Diagramación de libros y de revistas.
+-   Trabajos de impresión, como tarjetas, **tercerizando** la
+    producción.
+-   Proyectos integrales con impresión (incluida impresión offset),
+    gestionando cada etapa de la producción con proveedores.
+
+**No se acepta:**
+
+-   Impresión pura, es decir, que el cliente aporte sus placas o su
+    papel y solo se le pida imprimir, porque no hay maquinaria propia.
+
+**Proveedores:** no hay proveedores definidos todavía. Christian sabe
+dónde encontrarlos y cómo seleccionarlos.
+
+**Cliente ideal en esta etapa:** pendiente. Por ahora se acepta lo que
+llegue.
+
+### 3.6. Orientación comercial
 
 -   Prioridad: conseguir clientes, consultas y trabajos remunerados.
--   Oferta inicial: impresión y producción gráfica integral.
--   Línea complementaria: diagramación y trabajos editoriales.
 -   Captación: visitas presenciales, observación de necesidades de
     establecimientos, contactos y seguimiento.
 -   Necesidades de desarrollo: proveedores, referencias de costos,
@@ -195,7 +287,7 @@ No se debe afirmar que existe una cartera de clientes, una red
 consolidada de proveedores, una lista definitiva de precios o un
 portafolio completo si esos elementos no han sido confirmados.
 
-### 3.5. Identidad visual
+### 3.7. Identidad visual
 
 La identidad existente utiliza principalmente rojo y blanco. El logotipo
 presenta una figura blanca estilizada asociada a una plumilla o punta de
@@ -205,7 +297,7 @@ Se busca mantener continuidad con la identidad ya utilizada en la
 tarjeta física. No se debe proponer un cambio integral de paleta o
 logotipo sin una razón concreta y sin aprobación.
 
-### 3.6. Estado general
+### 3.8. Estado general
 
 **En desarrollo, con prioridad comercial inmediata.**
 
@@ -221,7 +313,7 @@ contenidos todavía requieren ejecución sostenida.
 ### 4.1. Identidad y propósito
 
 **Nombre:** Libros de Amazonas\
-**Actividad:** librería y comercialización de libros.
+**Actividad:** venta de libros usados a clientes finales.
 
 Libros de Amazonas es el proyecto orientado a seleccionar, organizar,
 ofrecer y comercializar libros.
@@ -231,34 +323,45 @@ de libros, no a una editorial.
 
 ### 4.2. Antecedentes
 
-La Fanpage fue creada el 24 de mayo de 2020 y conservaba aproximadamente
-24 seguidores de su etapa anterior, según el estado observado durante el
-trabajo previo.
+La Fanpage estuvo inactiva durante varios años y se está reactivando.
+Christian cuenta con experiencia y con stock de libros usados.
 
-Existe una relación familiar y de experiencia con el comercio de libros
-usados, vinculada a la trayectoria del padre de Christian.
+### 4.3. Expectativa de desarrollo
 
-### 4.3. Orientación comercial
+**Establecido.** Libros de Amazonas puede ser la página que venda más
+rápido, porque ya existen experiencia y existencias. Se asume que el
+proyecto se irá reorientando con la práctica. Lo importante es empezar.
 
--   Seleccionar títulos disponibles y verificables.
--   Construir gradualmente un catálogo real.
--   Registrar existencias, estado y precios.
--   Publicar libros de manera progresiva.
--   Definir condiciones de entrega, recojo y pago.
--   Explorar combinaciones y ofertas de títulos cuando sean
-    comercialmente convenientes.
+### 4.4. Inventario
 
-La comunicación no debe aparentar que existe un catálogo amplio si
-todavía no está inventariado. Cada publicación debe corresponder a un
-ejemplar o una oferta cuya disponibilidad pueda confirmarse.
+-   Libros ya seleccionados: alrededor de 30.
+-   Stock total estimado: mucho mayor, hasta unos 300 libros.
 
-### 4.4. Criterio de identidad
+Cada publicación debe corresponder a un ejemplar cuya disponibilidad
+pueda confirmarse. La comunicación no debe aparentar un catálogo mayor
+al que está inventariado.
+
+### 4.5. Venta, pago y entrega
+
+-   **Pago:** probablemente por transferencia bancaria mediante alguna
+    aplicación o plataforma web. Sin definir.
+-   **Envío y entrega:** **pendiente.** Hay varios escenarios en
+    evaluación: pago al recibir, montos mínimos de compra, distancias,
+    costo de delivery y punto de encuentro cercano para ambas partes.
+    Se definirá con los primeros casos reales.
+
+### 4.6. Contenido de la página
+
+Además de los libros en venta, la página publica información y
+comentarios sobre libros y publicaciones.
+
+### 4.7. Criterio de identidad
 
 Libros de Amazonas comercializa y facilita la circulación de libros. No
 debe confundirse con Ediciones Umbral, aunque pueda convertirse en un
 canal para ofrecer publicaciones de esa editorial.
 
-### 4.5. Estado general
+### 4.8. Estado general
 
 **En desarrollo.** La página fue recuperada y está disponible. La
 selección e inventario de títulos, la organización del catálogo y la
@@ -271,7 +374,7 @@ actividad comercial requieren continuidad.
 ### 5.1. Identidad y propósito
 
 **Nombre:** Ediciones Umbral\
-**Naturaleza:** editorial independiente.
+**Naturaleza:** sello editorial propio, de filosofía y literatura.
 
 Presentación institucional trabajada:
 
@@ -282,9 +385,17 @@ Presentación institucional trabajada:
 
 Ediciones Umbral busca desarrollar una actividad editorial
 independiente, con identidad cultural propia y posibilidades de
-sostenibilidad.
+sostenibilidad. Con publicaciones propias y, quizá, reediciones.
 
-### 5.2. Orientación editorial
+### 5.2. Meta a largo plazo
+
+**Establecido.** Es el proyecto de largo plazo: un sello con varios
+títulos en stock y otros en archivo, del que Christian pueda vivir.
+
+En la etapa actual está en **segundo plano, en mantenimiento**. No se le
+impone la urgencia de ingresos de Parada Gráfica.
+
+### 5.3. Orientación editorial
 
 Sus áreas de interés comprenden:
 
@@ -297,7 +408,27 @@ La selección de títulos debe responder a una línea editorial
 reconocible. No se debe confundir la editorial con una imprenta ni
 reducir su identidad a la venta de libros.
 
-### 5.3. Producción y desarrollo
+**Contenido de la página:** puntual, de interés histórico o ensayístico.
+La definición detallada queda pendiente.
+
+### 5.4. Primeros títulos
+
+**En desarrollo.** Hay tres libros de filosofía en consideración, de
+Nietzsche, Sartre y Martin Heidegger.
+
+-   **Heidegger:** se trata de un ensayo sobre su obra, no de una
+    reedición. Nació de un trabajo monográfico elaborado entre varias
+    personas. La autoría corresponde a otra persona y todavía no ha
+    tomado forma de libro. El plan es probar primero el contenido en la
+    página y luego presentar el libro.
+-   **Nietzsche y Sartre:** su naturaleza está **pendiente** de
+    definir.
+
+Antes de publicar cualquier título deben verificarse los derechos
+(autoría, traducción, autorizaciones). La IA no debe tratar estos
+títulos como publicaciones existentes del sello.
+
+### 5.5. Producción y desarrollo
 
 Se ha considerado un modelo de producción digital y artesanal, con
 tirajes iniciales reducidos y desarrollo progresivo del catálogo.
@@ -315,18 +446,11 @@ Las posibilidades técnicas, la disponibilidad de equipos, los costos,
 los permisos y la viabilidad de cada título deben verificarse antes de
 convertirlos en compromisos de producción.
 
-### 5.4. Relación familiar y antecedentes
+Este contexto no debe utilizarse para atribuir a la editorial un
+catálogo, una trayectoria comercial o publicaciones que todavía no hayan
+sido efectivamente desarrolladas bajo su identidad.
 
-Es un proyecto que Christian desarrolla junto con su padre. Existe una
-historia familiar vinculada al comercio de libros y a experiencias
-anteriores de elaboración de publicaciones artesanales.
-
-Esta referencia histórica aporta contexto, pero no debe utilizarse para
-atribuir a la editorial un catálogo, una trayectoria comercial o
-publicaciones que todavía no hayan sido efectivamente desarrolladas bajo
-su identidad.
-
-### 5.5. Estado general
+### 5.6. Estado general
 
 **En desarrollo de mediano y largo plazo.** La identidad y la
 presentación institucional están establecidas. La construcción del
@@ -388,7 +512,8 @@ La prioridad no es idéntica para los tres proyectos.
 ### 7.1. Prioridad inmediata: Parada Gráfica
 
 El objetivo inmediato es activar la actividad comercial, conseguir
-consultas y convertir oportunidades en trabajos remunerados.
+consultas y convertir oportunidades en trabajos remunerados, aceptando
+los encargos que lleguen en esta etapa.
 
 La prioridad práctica es avanzar con acciones verificables: contacto con
 potenciales clientes, visitas, cotizaciones, seguimiento y publicaciones
@@ -396,20 +521,35 @@ que respalden la oferta.
 
 ### 7.2. Desarrollo paralelo: Libros de Amazonas
 
-Puede avanzar en paralelo mediante la selección e inventario de libros,
-la organización de ofertas y la publicación gradual de un catálogo real.
+Puede avanzar en paralelo y es la página con mayor probabilidad de
+generar ventas rápidas. Requiere selección e inventario de libros,
+organización de ofertas y publicación gradual de un catálogo real.
 
 ### 7.3. Desarrollo progresivo: Ediciones Umbral
 
-Debe continuar su desarrollo editorial sin imponerle la misma urgencia
-de ingresos que a Parada Gráfica. Conviene avanzar mediante decisiones
-concretas de catálogo, selección, edición y producción.
+Se mantiene en segundo plano, con mantenimiento y avance gradual en
+decisiones concretas de catálogo, selección, edición y producción.
 
 ### 7.4. Identidad personal
 
 El perfil personal debe desarrollarse de manera coherente con la persona
 y sus actividades, sin convertirlo en una tarea promocional adicional
-que compita innecesariamente con la ejecución de los proyectos.
+que compita innecesariamente con la ejecución de los proyectos. Se le
+dedican 15 minutos diarios, como parte de la participación en grupos
+culturales (véase 7.5).
+
+### 7.5. Ritmo mínimo semanal
+
+**Propuesta.** Un mínimo sostenible, ajustable con la práctica:
+
+| Frente | Ritmo mínimo |
+|---|---|
+| Parada Gráfica | 2 publicaciones por semana |
+| Libros de Amazonas | 3 libros por semana |
+| Ediciones Umbral | 1 publicación cada 2 semanas |
+| Grupos culturales | 15 minutos diarios |
+
+La frecuencia de publicación del perfil personal queda **pendiente**.
 
 ------------------------------------------------------------------------
 
@@ -421,14 +561,17 @@ de la cuenta en la que se publicará.
   -----------------------------------------------------------------------
   Identidad                           Centro de comunicación
   ----------------------------------- -----------------------------------
-  Christian Balvin Rodríguez          Persona, trayectoria, intereses,
-                                      relaciones y actividades.
+  Christian Balvin Rodríguez          Literatura, cultura, arte e
+                                      historia; presencia personal y
+                                      ampliación de la red cultural.
 
   Parada Gráfica                      Necesidades de clientes y
-                                      soluciones gráficas.
+                                      soluciones gráficas, con evolución
+                                      hacia el diseño editorial.
 
   Libros de Amazonas                  Libros disponibles, selección,
-                                      información y comercialización.
+                                      comentarios sobre libros y
+                                      comercialización.
 
   Ediciones Umbral                    Obras, autores, pensamiento,
                                       criterios y actividad editorial.
@@ -501,6 +644,10 @@ La IA debe:
 -   Priorizar acciones concretas y verificables frente a planes
     innecesariamente extensos.
 -   Mantener continuidad con las decisiones confirmadas por Christian.
+-   No redactar para el perfil personal contenido promocional de las
+    Fanpages ni contenido familiar o sentimental.
+-   No presentar como publicados o disponibles los títulos de Ediciones
+    Umbral que aún están en evaluación.
 
 ### 9.4. Límites de este documento
 
@@ -513,6 +660,17 @@ No debe asumir que una información histórica sigue vigente si requiere
 actualización, por ejemplo: precios, inventarios, proveedores,
 seguidores, disponibilidad, datos de contacto o estado de una
 publicación.
+
+### 9.5. Distribución del trabajo con herramientas de IA
+
+**Establecido.** Los proyectos de IA se reparten así:
+
+-   Parada Gráfica y el perfil personal: proyectos en ChatGPT, usados
+    para preparar contenido de Facebook.
+-   Libros de Amazonas y Ediciones Umbral: proyectos en Claude.
+
+Cada proyecto tiene instrucciones que indican consultar este documento
+al iniciar cada chat.
 
 ------------------------------------------------------------------------
 
@@ -546,21 +704,41 @@ Cada modificación sustancial debe incluir:
 
 ### 10.4. Registro de cambios
 
-  -----------------------------------------------------------------------
+  ----------------------------------------------------------------------
   Versión                 Fecha                   Descripción
-  ----------------------- ----------------------- -----------------------
+  ----------------------- ----------------------- ----------------------
   0.1                     2026-11-30              Primera estructura del
                                                   documento maestro.
-                                                  Pendiente de revisión y
-                                                  aprobación de
-                                                  Christian.
 
-  -----------------------------------------------------------------------
+  0.2                     2026-11-30              Parada Gráfica:
+                                                  oferta real y giro
+                                                  gradual hacia el
+                                                  diseño editorial.
+                                                  Perfil personal:
+                                                  reglas de contenido y
+                                                  objetivo de red.
+                                                  Libros de Amazonas:
+                                                  expectativa,
+                                                  inventario y venta.
+                                                  Ediciones Umbral:
+                                                  meta de largo plazo y
+                                                  primeros títulos. Se
+                                                  retiraron datos
+                                                  personales de
+                                                  terceros. Pendiente de
+                                                  revisión y aprobación
+                                                  de Christian.
+  ----------------------------------------------------------------------
 
 ### 10.5. Información que no debe publicarse
 
-Si el repositorio es público, este documento debe limitarse a
-información estratégica que pueda consultarse públicamente.
+El repositorio es público. **Decisión de Christian:** se mantiene
+público para que el documento sea actualizable y cada IA pueda leerlo
+automáticamente desde el enlace, sin cargarlo manualmente en cada
+proyecto.
+
+Por ello, el documento debe limitarse a información estratégica que
+pueda consultarse públicamente.
 
 No incluir:
 
@@ -571,26 +749,33 @@ No incluir:
 -   Costos, márgenes, acuerdos o información comercial confidencial que
     no se desee divulgar.
 
-La publicación de una versión pública debe ser una decisión consciente
-de Christian.
-
 ------------------------------------------------------------------------
 
 ## 11. Datos pendientes de confirmación
 
-Este primer borrador reúne información trabajada anteriormente, pero no
+Este borrador reúne la información trabajada hasta ahora, pero no
 pretende dar por concluido el diseño del ecosistema.
 
-Conviene revisar y confirmar:
+**Pendiente de definir:**
+
+-   Cliente ideal de Parada Gráfica en la etapa actual.
+-   Fecha o condición para el giro de Parada Gráfica hacia el diseño
+    editorial.
+-   Proveedores de producción gráfica.
+-   Frecuencia de publicación del perfil personal.
+-   Mención de los proyectos desde el perfil personal (véase 2.4).
+-   Condiciones de envío, entrega y pago de Libros de Amazonas.
+-   Naturaleza de los libros de Nietzsche y Sartre en Ediciones Umbral.
+-   Definición del contenido de Ediciones Umbral.
+-   Derechos y autorizaciones de los títulos de Ediciones Umbral.
+
+**Por confirmar de la versión anterior:**
 
 -   La descripción definitiva de la identidad personal.
--   La presentación y el posicionamiento definitivo de cada Fanpage.
 -   Los enlaces oficiales de Facebook de las cuatro identidades.
 -   El estado actual de las páginas y sus datos públicos.
--   Las relaciones entre proyectos que se desean comunicar públicamente.
 -   La existencia de documentos especializados y sus respectivos
     enlaces.
--   La política de publicación del repositorio: público o privado.
 
 ------------------------------------------------------------------------
 
